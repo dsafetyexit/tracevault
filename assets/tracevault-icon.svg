@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0747A6"/>
+      <stop offset="100%" stop-color="#0052CC"/>
+    </linearGradient>
+    <linearGradient id="shield" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.98"/>
+      <stop offset="100%" stop-color="#DEEBFF" stop-opacity="0.95"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="108" fill="url(#bg)"/>
+  <!-- Shield outline -->
+  <path d="M256 76 L396 132 V252 C396 346 334 414 256 444 C178 414 116 346 116 252 V132 Z" fill="url(#shield)"/>
+  <!-- Inner dark vault core -->
+  <path d="M256 114 L362 156 V250 C362 322 314 374 256 398 C198 374 150 322 150 250 V156 Z" fill="#091E42"/>
+  <!-- Traceability Graph Edges -->
+  <line x1="196" y1="210" x2="256" y2="178" stroke="#4C9AFF" stroke-width="10" stroke-linecap="round"/>
+  <line x1="316" y1="210" x2="256" y2="178" stroke="#4C9AFF" stroke-width="10" stroke-linecap="round"/>
+  <line x1="196" y1="210" x2="256" y2="296" stroke="#36B37E" stroke-width="10" stroke-linecap="round"/>
+  <line x1="316" y1="210" x2="256" y2="296" stroke="#36B37E" stroke-width="10" stroke-linecap="round"/>
+  <!-- Graph Nodes -->
+  <circle cx="256" cy="178" r="18" fill="#4C9AFF"/>
+  <circle cx="196" cy="210" r="16" fill="#FFFFFF"/>
+  <circle cx="316" cy="210" r="16" fill="#FFFFFF"/>
+  <!-- Verified Check Seal Node -->
+  <circle cx="256" cy="296" r="34" fill="#00875A"/>
+  <path d="M240 296 L252 308 L275 283" fill="none" stroke="#FFFFFF" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
